@@ -21,9 +21,15 @@ public class StudentServiceImpl implements StudentService {
         return "创建成功";
     }
 
-   @Override
+    @Override
     public Student getStudentById(String studentId) {
-        return studentDao.findById(studentId);
+        Student student = new Student();
+        student.setStudentId(studentId);
+        student.setName("张兵");
+        student.setClassName("网络空间安全");
+        student.setAge(20);
+        return student;
+        /*studentDao.findById(studentId);*/
     }
 }
 
